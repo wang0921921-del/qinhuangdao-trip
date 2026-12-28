@@ -199,6 +199,33 @@
 
   $("#transport-note").textContent = TRIP.transport.note;
 
+  /* ---------- 住处 ---------- */
+  $("#stay-card").innerHTML =
+    "<h3>" +
+    TRIP.stay.name +
+    "</h3>" +
+    '<p class="stay-desc">' +
+    TRIP.stay.desc +
+    "</p>" +
+    TRIP.stay.rows
+      .map(function (r) {
+        return (
+          '<div class="stay-row"><span>' +
+          r.label +
+          "</span><span>" +
+          r.value +
+          "</span></div>"
+        );
+      })
+      .join("") +
+    '<ul class="tips-mini">' +
+    TRIP.stay.tips
+      .map(function (t) {
+        return "<li>" + t + "</li>";
+      })
+      .join("") +
+    "</ul>";
+
   /* ---------- 美食 ---------- */
   $("#food-card").innerHTML =
     "<h3>" +

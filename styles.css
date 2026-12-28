@@ -748,6 +748,49 @@ button:focus-visible {
   border-radius: 999px;
 }
 
+/* ============ 住处 ============ */
+.stay-card h3 {
+  margin-bottom: 6px;
+}
+
+.stay-desc {
+  margin: 0 0 14px;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.stay-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 11px 0;
+  font-size: 0.9rem;
+  border-bottom: 1px dashed rgba(10, 37, 64, 0.1);
+}
+
+.stay-row span:first-child {
+  flex: 0 0 auto;
+  color: var(--muted);
+}
+
+.stay-row span:last-child {
+  text-align: right;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.tips-mini {
+  display: grid;
+  gap: 6px;
+  margin: 14px 0 0;
+  padding-left: 18px;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
 /* ============ 美食 ============ */
 .food-item {
   display: flex;
@@ -1063,6 +1106,15 @@ button:focus-visible {
   .hero__share {
     max-width: 92%;
     font-size: 0.74rem;
+  }
+
+  .nav__inner {
+    gap: 2px;
+  }
+
+  .nav a {
+    padding: 7px 10px;
+    font-size: 0.82rem;
   }
 
   .meta-grid {
