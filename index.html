@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a2540">
+  <meta name="description" content="2026 跨年 · 望京出发秦皇岛 3 天 2 晚自驾游玩攻略：4 人、2 名司机、节奏轻松。">
+  <title>秦皇岛 · 冬季看海计划｜望京自驾 3 天 2 晚</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a2540'/%3E%3Ccircle cx='42' cy='24' r='10' fill='%23ffb703'/%3E%3Cpath d='M4 44c8-6 16-6 24 0s16 6 24 0 8-4 8-4v20H4z' fill='%232b7ea1'/%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="hero" id="top">
+    <div class="hero__bg" aria-hidden="true">
+      <div class="hero__glow"></div>
+      <div class="hero__sun"></div>
+      <svg class="hero__birds" viewBox="0 0 200 80" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <path d="M10 40 q8 -8 16 0 q8 -8 16 0"/>
+        <path d="M58 22 q6 -6 12 0 q6 -6 12 0"/>
+        <path d="M120 48 q5 -5 10 0 q5 -5 10 0"/>
+      </svg>
+      <svg class="hero__waves" viewBox="0 0 1440 240" preserveAspectRatio="none">
+        <path class="wave wave--1" d="M0,150 C180,90 360,200 540,150 C720,100 900,190 1080,140 C1260,90 1380,160 1440,130 L1440,240 L0,240 Z"/>
+        <path class="wave wave--2" d="M0,180 C200,130 400,220 620,170 C840,120 1040,210 1240,165 C1340,145 1400,160 1440,150 L1440,240 L0,240 Z"/>
+        <path class="wave wave--3" d="M0,205 C240,175 420,230 660,200 C900,170 1100,230 1320,200 C1380,192 1420,198 1440,195 L1440,240 L0,240 Z"/>
+      </svg>
+    </div>
+    <div class="wrap hero__content">
+      <p class="hero__eyebrow">WANGJING → QINHUANGDAO · WINTER</p>
+      <h1 class="hero__title" id="hero-title"></h1>
+      <p class="hero__sub" id="hero-sub"></p>
+      <p class="hero__dates" id="hero-dates"></p>
+      <div class="hero__countdown" id="countdown" aria-live="polite"></div>
+      <div class="hero__actions">
+        <a href="#days" class="btn btn--primary">看行程</a>
+        <a href="#packing" class="btn btn--ghost">收拾行李</a>
+      </div>
+      <p class="hero__share">长按右上角「···」→ 转发给同行的三个人</p>
+    </div>
+    <a class="hero__scroll" href="#overview" aria-label="向下查看">向下看 ↓</a>
+  </header>
+
+  <nav class="nav" aria-label="页面导航">
+    <div class="wrap nav__inner">
+      <a href="#days">行程</a>
+      <a href="#transport">自驾</a>
+      <a href="#food">吃什么</a>
+      <a href="#tips">冬季贴士</a>
+      <a href="#packing">清单</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <section class="section" id="overview">
+      <div class="section__head reveal">
+        <p class="eyebrow">01 / OVERVIEW</p>
+        <h2>三天两晚，四个人去看冬天的海</h2>
+        <p class="section__lead" id="intro"></p>
+      </div>
+      <div class="meta-grid" id="meta-grid"></div>
+    </section>
+
+    <section class="section" id="days">
+      <div class="section__head reveal">
+        <p class="eyebrow">02 / ITINERARY</p>
+        <h2>行程安排</h2>
+        <p class="section__lead">每天 9 点后起床，不赶景点。点开每一天看时间线，时间都是参考，按当天天气和路况调整。</p>
+      </div>
+      <div class="day-tabs" id="day-tabs" role="tablist" aria-label="选择日期"></div>
+      <div class="day-panels" id="day-panels"></div>
+    </section>
+
+    <section class="section" id="transport">
+      <div class="section__head reveal">
+        <p class="eyebrow">03 / SELF-DRIVE</p>
+        <h2>自驾与停车</h2>
+        <p class="section__lead">望京出发，京哈高速直达；两名司机轮换，路上不赶时间。</p>
+      </div>
+      <div class="transport-grid">
+        <article class="card drive-card reveal" id="drive-card"></article>
+        <div class="local-list" id="local-list"></div>
+      </div>
+      <p class="note reveal" id="transport-note"></p>
+    </section>
+
+    <section class="section" id="food">
+      <div class="section__head reveal">
+        <p class="eyebrow">04 / EAT</p>
+        <h2>吃什么</h2>
+        <p class="section__lead">没有忌口，四个人点菜正好可以多尝几样；热乎、不排队最重要。</p>
+      </div>
+      <article class="card food-card reveal" id="food-card"></article>
+    </section>
+
+    <section class="section" id="tips">
+      <div class="section__head reveal">
+        <p class="eyebrow">05 / WINTER TIPS</p>
+        <h2>冬季实用贴士</h2>
+        <p class="section__lead">海边冬天风硬、天黑早；自驾和看日落这几件事提前知道会舒服很多。</p>
+      </div>
+      <ol class="tips-list" id="tips-list"></ol>
+    </section>
+
+    <section class="section" id="packing">
+      <div class="section__head reveal">
+        <p class="eyebrow">06 / CHECKLIST</p>
+        <h2>行前待办 &amp; 行李清单</h2>
+        <p class="section__lead">点一下就能勾选，自动保存在当前浏览器里。</p>
+      </div>
+      <div class="two-col">
+        <article class="card checklist-card reveal">
+          <div class="checklist__head">
+            <h3>行前待办</h3>
+            <span class="checklist__count" id="checklist-count"></span>
+          </div>
+          <div class="progress"><span id="checklist-bar"></span></div>
+          <div class="check-list" id="checklist-items"></div>
+        </article>
+        <article class="card checklist-card reveal">
+          <div class="checklist__head">
+            <h3>行李清单</h3>
+            <span class="checklist__count" id="packing-count"></span>
+          </div>
+          <div class="progress"><span id="packing-bar"></span></div>
+          <div class="check-list" id="packing-items"></div>
+        </article>
+      </div>
+      <p class="reset-row"><button class="btn btn--small" id="reset-checks" type="button">清空勾选</button></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p class="footer__title" id="footer-title"></p>
+      <p class="footer__note">本页为个人出行参考：路况、景区开放时间与票价以官方最新信息为准。酒店由你们自己定，这里只负责玩得舒服。路上慢点开。</p>
+      <p class="footer__small">Made with 海风、热咖啡和两名司机 · 2026</p>
+    </div>
+  </footer>
+
+  <noscript>
+    <p style="padding:24px;text-align:center">这个页面需要开启 JavaScript 才能显示完整行程。</p>
+  </noscript>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
